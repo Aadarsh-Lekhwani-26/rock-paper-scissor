@@ -1,0 +1,167 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Main Game Container */
+
+.game{
+  min-height: 100vh;
+  background: linear-gradient(135deg, #0f172a, #020617);
+  color: white;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 30px;
+}
+
+/* Title */
+
+.game h1{
+  font-size: 2.5rem;
+  margin-bottom: 30px;
+  letter-spacing: 1px;
+  text-align: center;
+  color: #38bdf8;
+}
+
+/* Moves Section */
+
+#moves{
+  display: flex;
+  justify-content: space-between;
+  gap: 60px;
+  margin-bottom: 40px;
+  width: 100%;
+  max-width: 800px;
+}
+
+/* Move Cards */
+
+.kiskiMove{
+  background: rgba(255,255,255,0.05);
+  padding: 25px;
+  border-radius: 15px;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+  flex: 1;
+  text-align: center;
+  transition: 0.3s ease;
+}
+
+.kiskiMove:hover{
+  transform: translateY(-5px);
+}
+
+.kiskiMove h2{
+  color: #22d3ee;
+  margin-bottom: 20px;
+}
+
+/* Buttons */
+
+ul{
+  list-style: none;
+  display: flex;
+  flex-direction: row;
+  gap: 30px;
+  justify-content: center;
+  margin: 0;
+  padding: 0;
+}
+
+li{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  font-size: 18px;
+}
+
+button{
+  font-size: 28px;
+  padding: 12px 18px;
+  border-radius: 12px;
+  border: none;
+  cursor: pointer;
+  background: rgba(255,255,255,0.08);
+  color: white;
+  transition: all 0.25s ease;
+}
+
+button:hover{
+  transform: scale(1.15);
+  background: #38bdf8;
+  color: black;
+}
+
+/* Computer Move */
+
+#computerMove h3{
+  font-size: 60px;
+  margin-top: 20px;
+}
+
+/* Score Section */
+
+#displayScores{
+  background: rgba(255,255,255,0.05);
+  padding: 25px 40px;
+  border-radius: 15px;
+  text-align: center;
+  margin-bottom: 20px;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+
+#displayScores h2{
+  margin-bottom: 10px;
+  color: #22c55e;
+}
+
+#displayScores h4{
+  margin: 8px 0;
+  font-size: 18px;
+}
+
+/* Winner */
+
+#winner{
+  width: fit-content;
+  margin: 15px auto;
+  padding: 10px 20px;
+  border-radius: 10px;
+  background: rgba(56,189,248,0.2);
+}
+
+#winner h3{
+  color: #38bdf8;
+}
+
+/* Total Games */
+
+.game > h3{
+  margin-top: 15px;
+  color: #94a3b8;
+}
+
+/* Responsive */
+
+@media (max-width: 700px){
+
+  #moves{
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  ul{
+    gap: 20px;
+  }
+
+  button{
+    font-size: 24px;
+  }
+
+}

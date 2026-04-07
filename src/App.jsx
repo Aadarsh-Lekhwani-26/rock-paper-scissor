@@ -47,9 +47,9 @@ function App() {
   return (
     <>
       <div className='game'>
-        <h1>ROCK 🪨. PAPER 📄. SCISSOR ✄.</h1>
+        <h1>ROCK 🪨 PAPER 📄 SCISSOR ✄</h1>
         <div id='moves'>
-          <div id='yourMove'>
+          <div className='kiskiMove' id='yourMove'>
             <h2>Pick Your Move</h2>
             <ul>
               <li>Rock <button onClick={()=>{changeYourMove("rock")}}>🪨</button></li>
@@ -57,7 +57,7 @@ function App() {
               <li>Scissor <button onClick={()=>{changeYourMove("scissor")}}>✄</button></li>
             </ul>
           </div>
-          <div id='computerMove'>
+          <div className='kiskiMove' id='computerMove'>
             <h2>Computer's Move</h2>
             <h3>{computerMove}</h3>
             </div>
